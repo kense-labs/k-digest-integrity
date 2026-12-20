@@ -32,7 +32,7 @@ fn sha256_hex(data: const u8[:], out: u8[64]&) {
         var w: u32[64] = [0; 64];
         for i in 16 {
             let o = blk * 64 + i * 4;
-            w[i] = ((msg[o] as u32) << 24) | ((msg[o + 1] as u32) << 16) | ((msg[o + 2] as u32) << 8) | (msg[o + 3] as u32);
+            w[i] = ((msg[o] as u32) << 24) | ((msg[o + 1] as u32) << 16) | ((msg[o + 2] as u32) << 8) | (msg[o + 3]);
         }
         for i in 16..64 {
             let s0 = ror32(w[i - 15], 7) ^ ror32(w[i - 15], 18) ^ (w[i - 15] >> 3);
