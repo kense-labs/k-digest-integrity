@@ -1,4 +1,4 @@
-namespace core;
+namespace digest_integrity_core;
 
 import std;
 

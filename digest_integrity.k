@@ -1,7 +1,7 @@
 namespace digest_integrity;
 
 import std;
-import .internal.core;
+import .internal.digest_integrity_core;
 
 struct IntegrityVerdict {
     verified:     bool   = false,
@@ -28,7 +28,7 @@ fn verify_resource(sri: const u8[:], payload: const u8[:], out: IntegrityVerdict
         return 1;
     }
     var got: u8[64] = [0; 64];
-    core::sha256_hex(payload, got);
+    digest_integrity_core::sha256_hex(payload, got);
     var diff: u8 = 0;
     for i in 64 {
         diff |= got[i] ^ expected_hex[i];
