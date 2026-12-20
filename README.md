@@ -1,6 +1,6 @@
 # k-digest-integrity
 
-K0317 · 资源完整性清单 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0317 · 资源完整性清单 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 W3C 子资源完整性 (SRI) 校验器，内置真实 SHA-256 计算，解析 sha256-<hex> 清单并严格拒绝未知算法（绝不自动降级）与单字节篡改。
 
@@ -11,7 +11,7 @@ W3C 子资源完整性 (SRI) 校验器，内置真实 SHA-256 计算，解析 sh
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import digest_integrity;`：
 
 ```sh
-k add kense-labs/k-digest-integrity --version "^0.1.0"
+k add kense-labs/k-digest-integrity --version "^0.1.1"
 k lock
 k audit
 ```
